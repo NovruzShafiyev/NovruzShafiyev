@@ -1,23 +1,56 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Novruz Shafiyev
-========================================================================================================================================
+<p align="center"><img src="./orbit.gif" width="100%" alt="Novruz Shafiyev — QA Engineer | Manual & Automation Testing"></p>
 
-I am Front End developer.
---------------------------
+## 01　What I test
 
-*   🌍  I'm based in Baku, Azerbaijan
-*   🖥️  See my portfolio at <a target="_blank" rel="noreferrer" href='/'>Portfolio</a>
-*   🧠  Currently learning TypeScript
-*   🤝  I'm open to collaborating on interesting projects as a developer
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Skills
+**🟠 Web applications**
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a> &nbsp;
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a> &nbsp;
- <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a> &nbsp;
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a> &nbsp; <a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a> &nbsp; <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a> &nbsp; <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a> 
+I check form validation, user permissions and checkout flows, including edge cases.
 
-### Socials
+</td>
+<td width="50%" valign="top">
 
-<p align="left"> <a href="https://www.linkedin.com/in/novruzshafiyev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> </p>
+**🟠 REST APIs**
 
+I use Postman to check authentication, status codes, JSON responses and error handling.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**🟠 Database records**
+
+I write SQL queries to compare order totals, payment statuses and records across tables.
+
+</td>
+<td valign="top">
+
+**🟠 Browser automation**
+
+I write Playwright tests with locators and assertions to cover key user flows and catch regressions.
+
+</td>
+</tr>
+</table>
+
+## 02　Tools & technologies
+
+![Playwright](https://img.shields.io/badge/Playwright-18202c?style=for-the-badge&logo=playwright&logoColor=45ba4b)
+![TypeScript](https://img.shields.io/badge/TypeScript-18202c?style=for-the-badge&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-18202c?style=for-the-badge&logo=javascript)
+![Postman](https://img.shields.io/badge/Postman-18202c?style=for-the-badge&logo=postman)
+![Git](https://img.shields.io/badge/Git-18202c?style=for-the-badge&logo=git)
+![Jira](https://img.shields.io/badge/Jira-18202c?style=for-the-badge&logo=jira&logoColor=2684ff)
+
+## 03　Featured project
+
+### [QA Mentor ↗](https://qa-mentor-ten.vercel.app/)　·　Personal project　·　AZ / EN
+
+I built a bilingual QA practice platform with connected UI, API and SQL exercises. Users can design test cases, run them, report bugs and retest fixes.
+
+[![Open QA Mentor](https://img.shields.io/badge/Open_QA_Mentor-ffad70?style=for-the-badge)](https://qa-mentor-ten.vercel.app/)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-18202c?style=for-the-badge)](https://www.linkedin.com/in/novruzshafiyev/)
