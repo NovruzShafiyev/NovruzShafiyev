@@ -48,9 +48,9 @@ I write Playwright tests with locators and assertions to cover key user flows an
 
 ## 03　Featured project
 
-### [QA Mentor ↗](https://qa-mentor-ten.vercel.app/)　·　Personal project　·　AZ / EN
+### QA Mentor ↗　·　Personal project　·　AZ / EN
 
 I built a bilingual QA practice platform with connected UI, API and SQL exercises. Users can design test cases, run them, report bugs and retest fixes.
 
-[![Open QA Mentor](https://img.shields.io/badge/Open_QA_Mentor-ffad70?style=for-the-badge)](https://qa-mentor-ten.vercel.app/)
+![Open QA Mentor](https://img.shields.io/badge/Open_QA_Mentor-ffad70?style=for-the-badge)
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-18202c?style=for-the-badge)](https://www.linkedin.com/in/novruzshafiyev/)
